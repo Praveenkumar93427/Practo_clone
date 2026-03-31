@@ -1,0 +1,718 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    height: 100%;
+}
+
+.container {
+    height: 100%;
+
+}
+
+.nav {
+    height: 80px;
+    width: 100%;
+    /* flex-wrap: wrap; */
+    /* background-color:wheat; */
+    display: flex;
+    border-bottom: 2px solid rgb(236, 230, 230);
+    /* box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset; */
+
+}
+.nav h2 {
+    display: flex;
+    /* background-color: aquamarine; */
+    /* width: 120px; */
+    font-size: 2rem;
+    align-items: center;
+    margin-left: 30px; 
+    margin-top: 17px;
+    margin-bottom: 8px;
+    justify-content: center;
+    color: rgb(39, 39, 105);
+    font-family: "Lato", sans-serif;
+    /* font-size: 20px; */
+}
+
+
+
+.service {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.service ul {
+    display: flex;
+    gap: 20px;
+    margin-left: 30px;
+    align-items: center;
+    font-size: large;
+    font-size: 16px;
+    /* font-weight:80px; */
+
+}
+
+li {
+
+    list-style: none;
+    padding-top: 5px;
+    font-family: "Lato", Helvetica, Arial, sans-serif;
+}
+
+.service a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.navother {
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+
+}
+
+.navother ul {
+    display: flex;
+    gap: 30px;
+}
+
+
+.loginsignup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 100px;
+    margin-top: 25px;
+    margin-left: 50px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(121, 119, 119);
+    border-color: rgb(231, 226, 226);
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.navbuttton {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    border-top: solid;
+    border-bottom: solid;
+
+}
+
+.navbuttton a {
+    text-decoration: none;
+}
+.header
+{
+    /* border: solid; */
+    position: sticky;
+     top: 0px;
+     z-index: 1;
+    background-color: rgb(255, 255, 255);
+    /* padding-top: 100px; */
+}
+
+.content
+{
+    padding-top:10px;
+    height: 200vh;
+    width: 100%;
+    /* border: solid;    */
+    background-color: aliceblue;
+    /* position: ; */
+}
+
+.top
+{
+    height: 80vh;
+    width: 100%;
+   /* margin-top: 200px; */
+    background-image: url(./Firefly.png);
+    background-position: center;    
+    background-size: cover; 
+    /* border: solid; */
+    background-attachment: fixed;
+    color: white;
+
+}
+
+.top h2
+{
+    font-size: 45px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.top h3
+{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 40px;
+}
+.input {
+    display: flex;
+    margin-top: 25px;
+    /* margin-left: 100px; */
+    height: 50px;
+    justify-content: center;
+    /* margin: auto; */
+}
+.doc
+{
+    width: 400px;
+}
+span a
+{
+    color: rgb(139, 134, 134);
+    font-size: 13px;
+    margin-left: 30px;
+}
+
+.top p
+{
+    text-align: center;
+    margin-top: 8px;
+    color: rgb(139, 134, 134);
+}
+.image
+{
+    height: 80px;
+    width: 100%;
+    /* border: solid; */
+    margin-top: 167px;
+    background-image: url(./Screenshot\ 2026-03-25\ 172841.png);
+}
+.bottom
+{
+    height: 75vh;
+    width: 100%;
+}
+
+.bottomtop
+{
+    margin-top: 10px;
+    height: 400px;
+    width: 100%;
+    /* border: solid; */
+    display: flex;
+}
+
+.left
+{
+    /* display: flex; */
+   
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    color: rgb(77, 76, 76);
+}
+
+.left h3
+{
+ font-size: 50px;
+ margin-top: 70px;
+ font-weight: lighter;
+ margin-left: 100px;
+}
+
+
+.left p
+{
+ letter-spacing: 1px;
+ margin: 20px;
+ margin-left: 100px;
+}
+
+.left button
+{
+    height: 45px;
+    width: 150px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    margin-left: 100px;
+}
+.right
+{
+    
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    background-image: url(./security_1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.list
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+
+}
+
+.l1
+{
+    text-align: center;
+    margin-top: 100px;
+    padding-top: 10px;
+}
+
+.guaranteed
+{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    /* border: solid; */
+    /* background-color: beige; */
+}
+
+.guaranteedleft
+{
+    /* display: flex; */
+   
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    color: rgb(77, 76, 76);
+}
+
+.guaranteedleft h3
+{
+ font-size: 50px;
+ margin-top: 70px;
+ font-weight: lighter;
+ margin-left: 100px;
+}
+
+
+.guaranteedleft p
+{
+ letter-spacing: 1px;
+ margin: 20px;
+ margin-left: 100px;
+}
+
+.guaranteedleft button
+{
+    height: 45px;
+    width: 250px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    margin-left: 100px;
+}
+
+.guaranteedright
+{
+    
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    background-image: url(./videoframe_6834.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+
+.consult
+{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    /* border: solid; */
+    background-color:rgb(247, 247, 247);
+}
+
+.consultright
+{
+    /* display: flex; */
+   
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    color: rgb(77, 76, 76);
+}
+
+.consultright h3
+{
+ font-size: 50px;
+ margin-top: 70px;
+ font-weight: lighter;
+ margin-left: 100px;
+}
+
+
+.consultright p
+{
+ letter-spacing: 1px;
+ margin: 20px;
+ margin-left: 100px;
+}
+
+.consultleft
+{
+    
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    background-image: url(./videoframe_5943.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.consultright button
+{
+    height: 45px;
+    width: 250px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    margin-left: 100px;
+}
+
+
+
+.order
+{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    /* border: solid; */
+    /* background-color:rgb(247, 247, 247); */
+}
+
+.orderright
+{
+    /* display: flex; */
+   
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    
+      background-image: url(./order.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.orderleft h3
+{
+ font-size: 40px;
+ margin-top: 40px;
+ font-weight: lighter;
+ margin-left: 100px;
+}
+
+
+.orderleft p
+{
+ letter-spacing: 1px;
+ margin: 20px;
+ margin-left: 100px;
+ 
+}
+
+.orderleft
+{
+    
+    height: 100%;
+    width: 50%;
+    /* border: solid;   */
+  color: rgb(77, 76, 76);
+}
+
+.animation
+{
+    display: flex;
+    align-items: center;
+}
+.orderleft button
+{
+    height: 45px;
+    width: 150px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    margin-left: 100px;
+}
+
+.round
+{
+    height: 25px;
+    width: 25px;
+    display: flex;
+    border-radius: 50%;
+    margin-top: 15px;
+    margin-left: 15px;
+    align-items: center;
+    background-color: aquamarine;
+    animation-name: load;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out ;
+    animation-direction: alternate;
+
+}
+
+@keyframes load
+{
+    0%
+    {
+        transform: translatex(0);
+    }
+    100%
+    {
+        transform: translatex(50px );
+    }
+}
+.round p
+{
+    color: gray;
+}
+
+.consult
+{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    /* border: solid; */
+    background-color:rgb(247, 247, 247);
+}
+
+.consultright
+{
+    /* display: flex; */
+   
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    color: rgb(77, 76, 76);
+}
+
+.consultright h3
+{
+ font-size: 50px;
+ margin-top: 70px;
+ font-weight: lighter;
+ margin-left: 100px;
+}
+
+
+.consultright p
+{
+ letter-spacing: 1px;
+ margin: 20px;
+ margin-left: 100px;
+}
+
+.consultleft1
+{
+    
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    background-image: url(./record.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.consultright button
+{
+    height: 45px;
+    width: 250px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    margin-left: 100px;
+}
+
+.Provider
+{
+    display: flex;
+    height: 80vh;
+    margin-top: 20px;
+    width: 100%;
+    /* border: solid; */
+    /* background-color: beige; */
+}
+
+.Providerleft
+{
+    /* display: flex; */
+   
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    color: rgb(77, 76, 76);
+}
+
+.Providerleft h3
+{
+ font-size: 36px;
+ margin-top: 70px;
+ font-weight: lighter;
+ margin-left: 100px;
+}
+
+
+.Providerleft p
+{
+ letter-spacing: 1px;
+ margin: 20px;
+ margin-left: 100px;
+}
+
+.Providerleft button
+{
+    height: 45px;
+    width: 150px;
+    border: none;
+    background-color: blue;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    margin-left: 100px;
+}
+
+.Providerright
+{
+    
+    height: 100%;
+    width: 50%;
+    /* border: solid; */
+    background-image: url(./provider.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer
+{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(55, 55, 102);
+    margin-top: 50px;
+}
+
+.footr1
+{
+    height: 350px;
+    width:100%;
+
+/* border: solid; */
+}
+
+.footr2
+{
+    height: 150px;
+    width: 100%;
+    color: white;
+    /* display: flex; */
+    text-align: center;    
+    /* background-color: brown; */
+}
+
+.footr2 img{
+    margin-top: 20px;
+}
+
+.footr2 p
+{
+ margin-top: 20px;
+}
+
+.footr1
+{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    text-align: justify;
+}
+
+.footr1 a
+
+{
+    color: white;
+    text-decoration: none;
+}
+
+.atags
+{
+    /* border: solid; */
+    display: flex;
+    flex-direction:column;
+    /* align-items: center; */
+    padding-top: 30px;
+    padding-left: 60px;
+    text-align:left;
+    /* background-color: aliceblue; */
+}

@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: "Lato", sans-serif;
+    height: 100%;
+}
+
+.container
+{
+    height: 100%;
+ 
+}
+.nav
+{
+    height: 80px;
+    width: 100%;
+    /* flex-wrap: wrap; */
+    /* background-color:wheat; */
+    display: flex;
+    border-bottom: 2px solid rgb(236, 230, 230);
+    
+    /* box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset; */
+
+}
+
+.nav h2
+{
+    display: flex;
+    /* background-color: aquamarine; */
+    /* width: 120px; */
+    font-size: 2rem;
+    align-items: center;
+    margin-left: 35px;
+      margin-top: 17px;
+    margin-bottom: 8px;
+    justify-content: center;
+    color: rgb(39, 39, 105);
+    font-family: "Lato", sans-serif;
+    font-size: 30px;
+}
+.logo
+{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color:rgb(111, 111, 231) ;
+    margin-left:0.2vh;
+    margin-top: 1.5vh;
+}
+/* .left
+{
+    margin-right: ;
+} */
+
+.service
+{
+    display: flex;
+    align-items: center;
+    
+}
+.service ul
+{
+    display: flex;
+   gap: 20px;
+   margin-left: 50px;
+     align-items: center;
+    font-size: large;
+    font-size: 16px;
+    /* font-weight:80px; */
+   
+}
+li{
+   
+    list-style: none;
+    padding-top: 5px;
+    font-family: "Lato", Helvetica, Arial, sans-serif;
+}
+
+.service a{
+     text-decoration: none;
+     color: black;
+}
+
+
+.navother
+{
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+    
+}
+.navother ul
+{
+    display: flex;
+    gap: 30px;
+}
+.loginsignup
+{
+display: flex;
+align-items: center;
+justify-content: center;
+height: 30px;
+width: 100px;
+margin-top: 25px;
+margin-left: 50px;
+background-color: rgb(255, 255, 255);
+color: rgb(121, 119, 119);
+border-color: rgb(231, 226, 226);
+/* text-decoration: none; */
+}
+
+.navbuttton
+{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    border-top: solid;
+    border-bottom: solid;
+
+}
+
+.footer
+{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(55, 55, 102);
+    margin-top: 50px;
+}
+
+.footr1
+{
+    height: 350px;
+    width:100%;
+
+/* border: solid; */
+}
+
+.footr2
+{
+    height: 150px;
+    width: 100%;
+    color: white;
+    /* display: flex; */
+    text-align: center;    
+    /* background-color: brown; */
+}
+
+.footr2 img{
+    margin-top: 20px;
+}
+
+.footr2 p
+{
+ margin-top: 20px;
+}
+
+.footr1
+{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    text-align: justify;
+}
+
+.footr1 a
+
+{
+    color: white;
+    text-decoration: none;
+}
+
+.atags
+{
+    /* border: solid; */
+    display: flex;
+    flex-direction:column;
+    /* align-items: center; */
+    padding-top: 30px;
+    padding-left: 60px;
+    text-align:left;
+    /* background-color: aliceblue; */
+}
+
+
+.top-bar {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.top-bar span {
+    margin: 0 20px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* .top-bar .active {
+    color: #00a8cc;
+    border-bottom: 2px solid #00a8cc;
+    padding-bottom: 5px;
+} */
+
+/* Main layout */
+.content {
+    display: flex;
+    height: 90vh;
+}
+
+/* Left side */
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left img {
+    width: 70%;
+}
+
+/* Right side */
+.right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-box {
+    background: #fff;
+    padding: 25px;
+    width: 450px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-box h2 {
+    margin-bottom: 10px;
+}
+
+.doctor {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.doctor span {
+    color: orange;
+    cursor: pointer;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+/* Mobile input */
+.mobile {
+    display: flex;
+    gap: 10px;
+}
+
+.mobile select {
+width: 25%;
+}
+
+.mobile input {
+    width: 75%;
+}
+
+
+
+.top-bar a{
+    text-decoration: none;
+    color: gray;
+    font-size: 20px;
+    /* font-weight: bold; */
+}
+
+a
+{
+    text-decoration: none;
+}
+/* Checkbox */
+.checkbox {
+    display: flex;
+
+    gap: 10px;
+    width: 400px;
+    margin-top: 10px;
+    
+}
+
+.tick
+{
+    width: 50px;
+}
+.checkbox p{
+    font-size:12px;
+   
+}
+.terms {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.terms span {
+    color: #00a8cc;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #00a8cc;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0097b3;
+}
+
+/* ==================== TABLET (max-width: 768px) ==================== */
+@media (max-width: 768px) {
+
+    /* --- NAV --- */
+    .nav {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px 0;
+    }
+    .nav h2 {
+        margin-left: 10px;
+        font-size: 24px;
+    }
+    .service {
+        display: none;
+    }
+    .navother {
+        display: none;
+    }
+
+    /* --- CONTENT --- */
+    .content {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .left {
+        display: flex;
+        justify-content: center;
+    }
+    .left img {
+        width: 50%;
+        max-width: 300px;
+    }
+    .right {
+        width: 100%;
+    }
+    .form-box {
+        width: 100%;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+    .checkbox {
+        width: 100%;
+    }
+
+    /* --- FOOTER --- */
+    .footer {
+        height: auto;
+    }
+    .footr1 {
+        grid-template-columns: repeat(3, 1fr);
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .atags {
+        padding-left: 25px;
+    }
+    .footr2 {
+        height: auto;
+        padding: 20px 10px;
+    }
+}
+
+/* ==================== MOBILE (max-width: 480px) ==================== */
+@media (max-width: 480px) {
+
+    .left {
+        display: none;
+    }
+    .form-box {
+        padding: 20px 15px;
+    }
+    .footr1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .atags {
+        padding-left: 15px;
+    }
+}

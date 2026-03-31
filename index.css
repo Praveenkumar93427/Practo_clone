@@ -1,0 +1,929 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    height: 100%;
+}
+
+.container {
+    height: 100%;
+
+}
+
+.nav {
+    height: 80px;
+    width: 100%;
+    /* flex-wrap: wrap; */
+    /* background-color:wheat; */
+    display: flex;
+    border-bottom: 2px solid rgb(236, 230, 230);
+
+    /* box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset; */
+
+}
+
+.nav h2 {
+    display: flex;
+    /* background-color: aquamarine; */
+    /* width: 120px; */
+    font-size: 2rem;
+    align-items: center;
+    margin-left: 35px;
+    margin-top: 17px;
+    margin-bottom: 8px;
+    justify-content: center;
+    color: rgb(39, 39, 105);
+    font-family: "Lato", sans-serif;
+    font-size: 30px;
+}
+
+.logo {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: rgb(111, 111, 231);
+    margin-left: 0.2vh;
+    margin-top: 1.5vh;
+}
+
+/* .left
+{
+    margin-right: ;
+} */
+
+.service {
+    display: flex;
+    align-items: center;
+
+}
+
+.service ul {
+    display: flex;
+    gap: 20px;
+    margin-left: 50px;
+    align-items: center;
+    font-size: large;
+    font-size: 16px;
+    /* font-weight:80px; */
+
+}
+
+li {
+
+    list-style: none;
+    padding-top: 5px;
+    font-family: "Lato", Helvetica, Arial, sans-serif;
+}
+
+.service a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.navother {
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+
+}
+
+.navother ul {
+    display: flex;
+    gap: 30px;
+}
+
+
+.loginsignup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 100px;
+    margin-top: 25px;
+    margin-left: 50px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(121, 119, 119);
+    border-color: rgb(231, 226, 226);
+    /* text-decoration: none; */
+}
+
+a {
+    text-decoration: none;
+}
+
+.navbuttton {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    border-top: solid;
+    border-bottom: solid;
+
+}
+
+.navbuttton a {
+    text-decoration: none;
+}
+
+.input {
+    display: flex;
+    margin-top: 25px;
+    margin-left: 100px;
+}
+
+.loc {
+    width: 250px;
+    height: 40px;
+    padding-left: 1vh;
+}
+
+.doc {
+    width: 400px;
+    height: 40px;
+    padding-left: 1vh;
+}
+
+.service_cards {
+    margin-top: 80px;
+    display: flex;
+    gap: 45px;
+    justify-content: center;
+}
+
+.card {
+    height: 300px;
+    width: 220px;
+    /* display: flex; */
+    background-color: beige;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 15px;
+}
+
+.top {
+    height: 60%;
+    width: 100%;
+    background-color: rgb(132, 166, 228);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.top img {
+    width: 130px;
+    height: 160px;
+    margin-top: 20px;
+}
+
+.bottom {
+    text-align: center;
+    margin-top: 2vh;
+}
+
+.bottom h3 {
+    width: 100%;
+    height: 60px;
+}
+
+.specialities {
+    width: 100%;
+    height: 400px;
+    /* border: solid; */
+    /* height: 20vh; */
+    margin-top: 10vh;
+    color: rgb(65, 65, 70);
+    /* display: flex; */
+    /* align-items: center; */
+    padding-top: 5vh;
+
+}
+
+.r1 {
+    display: flex;
+    gap: 25%;
+    width: 100%;
+    height: 100px;
+    /* background-color: blueviolet; */
+}
+
+.r2 {
+    width: 100%;
+    display: flex;
+    /* background-color: rgb(142, 236, 142); */
+    justify-content: center;
+    gap: 20px;
+}
+
+.special {
+    height: 250px;
+    width: 200px;
+    /* border-radius:50%;  */
+    /* border: solid; */
+    text-align: center;
+    font-size: 16px;
+    padding-top: 5px;
+}
+
+.about p {
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+pre {
+    color: blue;
+}
+
+.special img {
+    height: 130px;
+    width: 130px;
+}
+
+.specialitiesdetails {
+    width: 600px;
+    /* background-color: azure; */
+    margin-left: 15vh;
+}
+
+.specialitiesdetails h3 {
+    font-size: 24px;
+}
+
+.specialities p {
+    margin-top: 1vh;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.r2 a {
+    color: rgb(65, 65, 70);
+}
+
+.viewall {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 200px;
+    border: 1px solid blue;
+
+    /* color: blue; */
+
+}
+
+.viewall a {
+    text-decoration: none;
+    color: blue;
+}
+
+
+.booking {
+    height: 400px;
+    width: 86%;
+    margin: auto;
+    /* border:solid; */
+    /* background-color: antiquewhite; */
+    color: rgb(65, 65, 70);
+    /* position: fixed; */
+}
+
+h3 {
+    font-size: 24px;
+}
+
+.book_a_doctor {
+    width: 600px;
+    /* background-color: azure; */
+    /* margin-left: 15vh; */
+    margin-top: 2vh;
+}
+
+.book_a_doctor h3 {
+    font-size: 24px;
+}
+
+.book_a_doctor p {
+    margin-top: 1vh;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.r3 {
+    display: flex;
+    overflow: auto;
+    scrollbar-width: none;
+    /* min-width: 270px; */
+    gap: 20px;
+    /* border: 
+    solid; */
+    height: 350px;
+
+}
+
+.book {
+    width: 270px;
+    height: 200px;
+    margin-top: 2vh;
+    /* border: solid; */
+}
+
+.book img {
+    height: 195px;
+    width: 265px;
+    border-radius: 10px;
+}
+
+.book h4 {
+    margin-top: 10px;
+}
+
+.over:hover {
+    /* margin-top: 10px; */
+    color: blue;
+}
+
+.book p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.over {
+    display: flex;
+    gap: 23px;
+    /* overflow: hidden; */
+}
+
+
+.artical {
+    height: 350px;
+    width: 100%;
+    /* border: solid; */
+    display: flex;
+    align-items: 30px;
+    margin-top: 5px;
+    color: rgb(56, 54, 54);
+    /* background-color: aliceblue; */
+}
+
+
+.inner1 {
+    width: 43%;
+    /* border: solid; */
+}
+
+.inner2 {
+    width: 57%;
+    /* border: solid; */
+}
+
+
+
+.footer {
+    height: 500px;
+    width: 100%;
+    background-color: rgb(55, 55, 102);
+    margin-top: 50px;
+}
+
+.footr1 {
+    height: 350px;
+    width: 100%;
+
+    /* border: solid; */
+}
+
+.footr2 {
+    height: 150px;
+    width: 100%;
+    color: white;
+    /* display: flex; */
+    text-align: center;
+    /* background-color: brown; */
+}
+
+.footr2 img {
+    margin-top: 20px;
+}
+
+.footr2 p {
+    margin-top: 20px;
+}
+
+.footr1 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    text-align: justify;
+}
+
+.footr1 a {
+    color: white;
+    text-decoration: none;
+}
+
+.atags {
+    /* border: solid; */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    padding-top: 30px;
+    padding-left: 60px;
+    gap: 5px;
+    text-align: left;
+    /* background-color: aliceblue; */
+}
+
+.inner2 {
+    display: flex;
+    margin-right: 50px;
+}
+
+.corona {
+    height: 340px;
+    width: 50%;
+    /* border: solid; */
+}
+
+.dr {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.supplement {
+    height: 340px;
+    width: 50%;
+    /* border: solid; */
+
+}
+
+
+.diseas {
+    margin-top: 5px;
+    font-size: 12px;
+    font-weight: bolder;
+    color: rgb(133, 132, 132);
+}
+
+.diseasabout {
+    font-weight: bolder;
+    letter-spacing: 0.3px;
+    margin-top: 5px;
+
+}
+
+.inner1 {
+    margin-left: 150px;
+    margin-right: 100px;
+    padding-top: 30px;
+}
+
+.application {
+    width: 100%;
+    height: 450px;
+    margin-top: 30px;
+    background-color: rgb(248, 248, 251);
+
+}
+
+.application img {
+    margin-top: 68px;
+    margin-left: 160px;
+}
+
+.application {
+    display: flex;
+    /* border: solid; */
+}
+
+.app {
+    width: 50%;
+}
+
+
+.download {
+    /* display: flex; */
+    /* border: solid; */
+    width: 400px;
+    color: rgb(71, 69, 69);
+    /* margin-right: 500px; */
+}
+
+.store-buttons i {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.download h2 {
+    font-size: 33px;
+    margin-top: 20%;
+    color: rgb(71, 69, 69);
+}
+
+.download p {
+    font-size: 14px;
+    margin-top: 5%;
+}
+
+.click {
+    font-size: 17px;
+    color: rgb(71, 69, 69);
+    font-weight: bold;
+    margin-top: 13%;
+}
+
+.inner1 h2 {
+    font-size: 35px;
+}
+
+.inner1 p {
+    padding-top: 5px;
+}
+
+.inner1 button {
+    height: 50px;
+    width: 140px;
+    border-radius: 5px;
+    background-color: rgb(65, 187, 228);
+    border-color: rgb(109, 211, 245);
+    color: white;
+    margin-top: 30px;
+    /* margin-left: 90px; */
+    /* font-size: 15px; */
+}
+
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.code {
+    background: #eee;
+    padding: 12px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid #ccc;
+}
+
+.application input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.application button {
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.input-box button {
+    background-color: #00a8cc;
+    color: white;
+}
+
+.store-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.store-buttons button {
+    background: #333;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+}
+
+.store-buttons button:hover {
+    opacity: 0.8;
+}
+
+
+.atags:hover {
+    text-decoration: underline;
+    color: white;
+
+}
+
+/* ==================== HAMBURGER MENU ==================== */
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 20px 15px;
+    color: rgb(39, 39, 105);
+    user-select: none;
+}
+
+
+/* ==================== TABLET (max-width: 768px) ==================== */
+@media (max-width: 768px) {
+
+    /* --- NAV --- */
+    .hamburger {
+        display: block;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px 0;
+        position: relative;
+    }
+
+    .nav h2 {
+        margin-left: 10px;
+        font-size: 24px;
+    }
+
+    .service,
+    .navother,
+    .navbutton {
+        display: none;
+        width: 100%;
+    }
+
+    /* .menu-toggle:checked ~ .service,
+    .menu-toggle:checked ~ .navother,
+    .menu-toggle:checked ~ .navbutton {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+    }  */
+    .service ul {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 10px;
+    }
+
+    .navother {
+        margin-left: 0;
+    }
+
+    .navother ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .loginsignup {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    /* --- SEARCH INPUTS --- */
+    .input {
+        flex-direction: column;
+        margin-left: 20px;
+        margin-right: 20px;
+        gap: 10px;
+    }
+
+    .loc,
+    .doc {
+        width: 100%;
+    }
+
+    /* --- SERVICE CARDS --- */
+    .service_cards {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .card {
+        width: calc(50% - 20px);
+    }
+
+    /* --- SPECIALITIES --- */
+    .specialities {
+        height: auto;
+        padding: 20px;
+    }
+
+    .r1 {
+        flex-direction: column;
+        gap: 15px;
+        height: auto;
+    }
+
+    .specialitiesdetails {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .viewall {
+        width: 180px;
+    }
+
+    .r2 {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .special {
+        width: calc(33% - 15px);
+    }
+
+    /* --- BOOKING --- */
+    .booking {
+        height: auto;
+        width: 95%;
+    }
+
+    .book_a_doctor {
+        width: 100%;
+    }
+
+    .r3 {
+        height: auto;
+    }
+
+    .book {
+        min-width: 230px;
+    }
+
+    .book img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* --- ARTICLES --- */
+    .artical {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .inner1 {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .inner2 {
+        width: 100%;
+        margin-right: 0;
+        margin-top: 20px;
+    }
+
+    .corona,
+    .supplement {
+        width: 50%;
+    }
+
+    .corona img,
+    .supplement img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* --- APP DOWNLOAD --- */
+    .application {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+        align-items: center;
+    }
+
+    .app {
+        width: 100%;
+        text-align: center;
+    }
+
+    .application img {
+        margin: 0 auto;
+        display: block;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .download {
+        width: 100%;
+        text-align: center;
+    }
+
+    .download h2 {
+        margin-top: 20px;
+        font-size: 26px;
+    }
+
+    .store-buttons {
+        justify-content: center;
+    }
+
+    .input-box {
+        justify-content: center;
+    }
+
+    /* --- FOOTER --- */
+    .footer {
+        height: auto;
+    }
+
+    .footr1 {
+        grid-template-columns: repeat(3, 1fr);
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .atags {
+        padding-left: 25px;
+    }
+
+    .footr2 {
+        height: auto;
+        padding: 20px 10px;
+    }
+}
+
+/* ==================== MOBILE (max-width: 480px) ==================== */
+@media (max-width: 480px) 
+{
+
+    /* --- SERVICE CARDS --- */
+    .service_cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 85%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* --- SPECIALITIES --- */
+    .r2 {
+        gap: 10px;
+        
+    }
+
+    .special {
+        width: calc(50% - 10px);
+    }
+
+    .special img {
+        height: 90px;
+        width: 90px;
+    }
+
+    /* --- BOOKING --- */
+    .booking {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .book {
+        min-width: 200px;
+    }
+
+    /* --- ARTICLES --- */
+    .inner2 {
+        flex-direction: column;
+    }
+
+    .corona,
+    .supplement {
+        width: 100%;
+    }
+
+    .inner1 h2 {
+        font-size: 24px;
+    }
+
+    /* --- APP DOWNLOAD --- */
+    .download h2 {
+        font-size: 22px;
+    }
+
+    .store-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .input-box {
+        flex-direction: column;
+    }
+
+    /* --- FOOTER --- */
+    .footr1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .atags {
+        padding-left: 15px;
+    }
+}

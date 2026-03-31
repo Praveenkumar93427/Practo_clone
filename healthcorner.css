@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f5f7;
+}
+
+/* Overlay */
+.overlay {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Box */
+.modal {
+    width: 800px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.close {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Content Layout */
+.content {
+    display: flex;
+}
+
+.left {
+    width: 55%;
+}
+
+.right {
+    width: 45%;
+    text-align: center;
+}
+
+/* Divider */
+.divider {
+    width: 1px;
+    background: #ddd;
+    margin: 0 20px;
+}
+
+/* Form Elements */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Speciality Box */
+.speciality-box {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #4caf50;
+    padding: 10px;
+    border-radius: 4px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Mobile Box */
+.mobile-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.mobile-box input {
+    border: none;
+    flex: 1;
+}
+
+.flag {
+    padding: 0 10px;
+}
+
+/* Note */
+.note {
+    font-size: 12px;
+    color: #777;
+    margin: 5px 0 15px;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #ccc;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+/* Right Section */
+.right img {
+    width: 100px;
+    margin-top: 20px;
+}
+
+.right h3 {
+    margin-top: 10px;
+    font-weight: normal;
+}
+
+
+
+
+
+.container
+{
+    height: 100%;
+ 
+}
+
+.nav
+{
+    height: 80px;
+    width: 100%;
+    /* flex-wrap: wrap; */
+    /* background-color:wheat; */
+    display: flex;
+    border-bottom: 2px solid rgb(236, 230, 230);
+    
+    /* box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset; */
+
+}
+
+.nav h2
+{
+    display: flex;
+    /* background-color: aquamarine; */
+    /* width: 120px; */
+    font-size: 2rem;
+    align-items: center;
+    margin-left: 35px;
+      margin-top: 17px;
+    margin-bottom: 8px;
+    justify-content: center;
+    color: rgb(39, 39, 105);
+    font-family: "Lato", sans-serif;
+    font-size: 30px;
+}
+.logo
+{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color:rgb(111, 111, 231) ;
+    margin-left:0.2vh;
+    margin-top: 1.5vh;
+}
+a{
+    text-decoration: none;
+}
+
+/* ==================== TABLET (max-width: 768px) ==================== */
+@media (max-width: 768px) {
+
+    .nav {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px 0;
+    }
+    .nav h2 {
+        margin-left: 10px;
+        font-size: 24px;
+    }
+    .modal {
+        width: 95%;
+        max-width: 700px;
+    }
+    .left {
+        width: 100%;
+    }
+    .right {
+        width: 100%;
+    }
+}
+
+/* ==================== MOBILE (max-width: 480px) ==================== */
+@media (max-width: 480px) {
+
+    .modal {
+        width: 95%;
+        padding: 15px;
+    }
+    .content {
+        flex-direction: column;
+    }
+    .left, .right {
+        width: 100%;
+    }
+    .divider {
+        width: 100%;
+        height: 1px;
+        margin: 15px 0;
+    }
+    .header h2 {
+        font-size: 18px;
+    }
+}
