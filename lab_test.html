@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Tests | Book Diagnostic Tests from Home | Practo</title>
+    <link rel="stylesheet" href="lab_test.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        @media (max-width: 768px) {
+            .top-nav .main-links, 
+            .top-nav .user-actions .provider-link, 
+            .top-nav .user-actions .security-link {
+                display: none !important;
+            }
+            .sub-header .container.flex-between {
+                flex-direction: column !important;
+                gap: 15px !important;
+                align-items: center !important;
+            }
+            .search-container {
+                display: flex !important;
+                flex-direction: column !important;
+                width: 100% !important;
+                background: none !important;
+                gap: 10px !important;
+                border: none !important;
+            }
+            .location-picker, .search-main {
+                width: 100% !important;
+                background: #f0f0f5 !important;
+                border: 1px solid #f0f0f5 !important;
+                border-radius: 8px !important;
+                padding: 12px 15px !important;
+            }
+            .hero-actions {
+                flex-direction: column !important;
+                gap: 15px !important;
+            }
+            .btn-call, .btn-whatsapp {
+                width: 100% !important;
+                justify-content: center !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="top-nav">
+            <div class="container flex-between">
+                <div class="logo">
+                   <a href="./index.html"> <span class="practo-text">practo</span></a>
+                </div>
+                <nav class="main-links">
+                    <ul>
+                        <li><a href="#">Find Doctors</a></li>
+                        <li><a href="#">Video Consult</a></li>
+                        <li><a href="#">Medicines</a></li>
+                        <li><a href="#" class="active">Lab Tests</a></li>
+                        <li><a href="#">Surgeries</a></li>
+                    </ul>
+                </nav>
+                <div class="user-actions">
+                    <span class="provider-link">For Corporates</span>
+                    <span class="provider-link">For Providers</span>
+                    <span class="security-link">Security & Help</span>
+                    <button class="btn-outline">Login / Signup</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-header">
+            <div class="container flex-between">
+                <div class="search-container">
+                    <div class="location-picker">
+                        <span class="icon">📍</span>
+                        <input type="text" value="Bangalore" readonly>
+                    </div>
+                    <div class="search-main">
+                        <span class="icon">🔍</span>
+                        <input type="text" placeholder="Search for tests, packages & profiles">
+                    </div>
+                </div>
+                <div class="cart-container">
+                    <span class="cart-icon">🛒</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Book Lab Tests Online</h1>
+                <p>Safe home sample collection | Digital reports in 24 hours</p>
+                
+                <div class="hero-actions">
+                    <button class="btn-call">
+                        <span class="icon">📞</span> Book Via Call
+                    </button>
+                    <button class="btn-whatsapp">
+                        <span class="icon">💬</span> Book Via Whatsapp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Concerns -->
+    <section class="health-concerns section-padding">
+        <div class="container">
+            <h2 class="section-title">Find Tests by Health Concern</h2>
+            <div class="concern-grid">
+                <div class="concern-item">
+                    <div class="concern-icon">🤒</div>
+                    <span>Fever</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">🩸</div>
+                    <span>Diabetes</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">🧴</div>
+                    <span>Skin</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">🫘</div>
+                    <span>Kidney</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">🍔</div>
+                    <span>Digestion</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">🎗️</div>
+                    <span>Cancer</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">🦴</div>
+                    <span>Bone</span>
+                </div>
+                <div class="concern-item">
+                    <div class="concern-icon">💓</div>
+                    <span>Sexual Health</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Packages -->
+    <section class="packages section-padding">
+        <div class="container">
+            <h2 class="section-title">Popular Health Checkup Packages</h2>
+            <div class="package-tabs">
+                <span class="tab active">Featured</span>
+                <span class="tab">Women's Health</span>
+                <span class="tab">Men's Health</span>
+            </div>
+            <div class="package-grid">
+                <div class="package-card">
+                    <div class="card-badge">SAFE</div>
+                    <h3>Young Indian Health Checkup</h3>
+                    <p class="test-count">Includes 37 tests</p>
+                    <ul class="test-highlights">
+                        <li>Ideal for individuals aged 18-35 yrs</li>
+                        <li>Liver Function Test</li>
+                        <li>Complete Blood Count</li>
+                    </ul>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price">₹699</span>
+                            <span class="original-price">₹1499</span>
+                        </div>
+                        <button class="btn-cart">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-badge">POPULAR</div>
+                    <h3>Comprehensive Gold Full Body Checkup</h3>
+                    <p class="test-count">Includes 78 tests</p>
+                    <ul class="test-highlights">
+                        <li>Ideal for individuals aged 35-50 yrs</li>
+                        <li>Vitamin Profile</li>
+                        <li>Lipid Profile</li>
+                    </ul>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price">₹1999</span>
+                            <span class="original-price">₹3999</span>
+                        </div>
+                        <button class="btn-cart">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <h3>Senior Citizen Advanced Pakcage</h3>
+                    <p class="test-count">Includes 90 tests</p>
+                    <ul class="test-highlights">
+                        <li>Ideal for individuals aged 60+ yrs</li>
+                        <li>Cardiac Risk Markers</li>
+                        <li>Kidney Function Test</li>
+                    </ul>
+                    <div class="card-footer">
+                        <div class="price-box">
+                            <span class="price">₹2499</span>
+                            <span class="original-price">₹4999</span>
+                        </div>
+                        <button class="btn-cart">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Diagnostic Tests -->
+    <section class="tests section-padding">
+        <div class="container">
+            <h2 class="section-title">Top Booked Diagnostic Tests</h2>
+            <div class="test-list-grid">
+                <div class="test-item">
+                    <div class="test-info">
+                        <h4>Thyroid Profile Total</h4>
+                        <p>Known as T3, T4, TSH Blood Test</p>
+                    </div>
+                    <div class="test-action">
+                        <span class="price">₹299</span>
+                        <button class="btn-add">ADD</button>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-info">
+                        <h4>Lipid Profile</h4>
+                        <p>Known as Cholesterol Test</p>
+                    </div>
+                    <div class="test-action">
+                        <span class="price">₹449</span>
+                        <button class="btn-add">ADD</button>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-info">
+                        <h4>Vitamin B12</h4>
+                        <p>Known as Cyanocobalamin Test</p>
+                    </div>
+                    <div class="test-action">
+                        <span class="price">₹699</span>
+                        <button class="btn-add">ADD</button>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-info">
+                        <h4>HbA1c</h4>
+                        <p>Known as Glycated Haemoglobin Test</p>
+                    </div>
+                    <div class="test-action">
+                        <span class="price">₹399</span>
+                        <button class="btn-add">ADD</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- How it Works -->
+    <section class="how-it-works section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">How it works?</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h4>Book tests & packages</h4>
+                    <p>Select from 2000+ tests and health packages</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h4>Home sample collection</h4>
+                    <p>A certified professional will visit your home/office</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h4>Reports in Practo App</h4>
+                    <p>Access your digital reports anytime from your app</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section-padding">
+        <div class="container">
+            <h2 class="section-title">Why book with us?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏠</div>
+                    <div>
+                        <h4>Safe home collection</h4>
+                        <p>Certified phlebotomists follow all safety protocols</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔬</div>
+                    <div>
+                        <h4>Certified labs</h4>
+                        <p>Tests conducted in NABL/CAP-certified laboratories</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📱</div>
+                    <div>
+                        <h4>Digital reports</h4>
+                        <p>Easily access and share your reports digitally</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <div>
+                        <h4>Best prices</h4>
+                        <p>Get the best deals on lab tests and health packages</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+           <footer>
+            <div class="footer">
+                <div class="footr1">
+                    <div class="atags">
+                        <a href=""> Practo</a>
+                        <a href=""> About</a>
+                        <a href=""> Blog</a>
+                        <a href=""> Careers</a>
+                        <a href=""> Press</a>
+                        <a href=""> Contact Us</a>
+                    </div>
+                    <div class="atags">
+                       <a href=""> For patients</a>
+                       <a href="">  Search for doctors</a>
+                        <a href="">Search for clinics</a>
+                        <a href="">Search for hospitals</a>
+                        <a href="">Book Diagnostic Tests</a>
+                        <a href="">Book Full Body Checkups</a>
+                        <a href="">Practo Plus</a>
+                        <a href="">Covid Hospital listing</a>
+                        <a href="">Practo Care Clinics</a>
+                        <a href="">Read health articles</a>
+                        <a href="">Read about medicines</a>
+                        <a href="">Practo drive</a>
+                        <a href="">Health app</a>
+                    </div>
+                    <div class="atags">
+                        <a href="">For doctors</a>
+                        <a href="">Practo Profile</a>
+                        <a href="">For clinics</a>
+                        <a href="">Ray by Practo</a>
+                        <a href="">Practo Reach</a>
+                        <a href="">Ray Tab</a>
+                        <a href="">Practo Pro</a>
+                    </div>
+                    <div class="atags">
+                        <a href="">For hospitals</a>
+                        <a href="">Insta by Practo</a>
+                        <a href="">Qikwell by Practo</a>
+                        <a href="">Practo Profile</a>
+                        <a href="">Practo Reach</a>
+                        <a href="">Practo Drive</a>
+                        <a href="">For Corporates</a>
+                        <a href="">Wellness Plans</a>
+                    </div>
+                    <div class="atags">
+                        <a href="">More</a>
+                        <a href="">Help</a>
+                        <a href="">Developers</a>
+                        <a href="">Privacy Policy</a>
+                        <a href="">Terms & Conditions</a>
+                        <a href="">PCS T&C</a>
+                        <a href="">Healthcare Directory</a>
+                        <a href="">Practo Health Wiki</a>
+                    </div>
+                    <div class="atags">
+                        
+                        <a href="">Social</a>
+                        <a href="">Facebook</a>
+                        <a href="">Twitter</a>
+                        <a href="">LinkedIn</a>
+                        <a href="">Youtube</a>
+                        <a href="">Github</a>
+                    </div>
+                </div>
+                <div class="footr2 align">
+                    <img src="./images/white_practo_logo.svg" alt="">
+                    <p>Copyright © 2026, Practo_Praveen. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+</body>
+</html>

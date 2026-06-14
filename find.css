@@ -139,7 +139,7 @@ a {
     height: 80vh;
     width: 100%;
    /* margin-top: 200px; */
-    background-image: url(./Firefly.png);
+    background-image: url(./images/Firefly.png);
     background-position: center;    
     background-size: cover; 
     /* border: solid; */
@@ -192,7 +192,7 @@ span a
     width: 100%;
     /* border: solid; */
     margin-top: 167px;
-    background-image: url(./Screenshot\ 2026-03-25\ 172841.png);
+    background-image: url(./images/Screenshot\ 2026-03-25\ 172841.png);
 }
 .bottom
 {
@@ -252,7 +252,7 @@ span a
     height: 100%;
     width: 50%;
     /* border: solid; */
-    background-image: url(./security_1.png);
+    background-image: url(./images/security_1.png);
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -326,7 +326,7 @@ span a
     height: 100%;
     width: 50%;
     /* border: solid; */
-    background-image: url(./videoframe_6834.png);
+    background-image: url(./images/videoframe_6834.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -374,7 +374,7 @@ span a
     height: 100%;
     width: 50%;
     /* border: solid; */
-    background-image: url(./videoframe_5943.png);
+    background-image: url(./images/videoframe_5943.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -410,7 +410,7 @@ span a
     width: 50%;
     /* border: solid; */
     
-      background-image: url(./order.svg);
+      background-image: url(./images/order.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -534,7 +534,7 @@ span a
     height: 100%;
     width: 50%;
     /* border: solid; */
-    background-image: url(./record.svg);
+    background-image: url(./images/record.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -605,7 +605,7 @@ span a
     height: 100%;
     width: 50%;
     /* border: solid; */
-    background-image: url(./provider.png);
+    background-image: url(./images/provider.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
